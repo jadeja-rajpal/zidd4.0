@@ -19,8 +19,8 @@ This repo is your home base for the next six weeks. Every module has its own fol
 | 01 | [Linux & Bash Foundations](modules/01-linux-bash/) | 1 | Both | Linux server administration | ✅ Ready |
 | 02 | [Docker: Containers from Scratch](modules/02-docker/) | 1 | Both | Containerize a multi-tier app | ✅ Ready |
 | 03 | [Kubernetes Core](modules/03-kubernetes-core/) | 2 | Both | Deploy to local Kubernetes | ✅ Ready |
-| 04 | [AWS Cloud Foundations](modules/04-aws-cloud-foundations/) | 2 | Both | Multi-AZ VPC on AWS | 🚧 Coming soon |
-| 05 | [Amazon EKS & Microservices](modules/05-eks-microservices/) | 3 | Both | Microservices on EKS | 🚧 Coming soon |
+| 04 | [AWS Cloud Foundations](modules/04-aws-cloud-foundations/) | 2 | Both | Multi-AZ VPC on AWS | ✅ Ready |
+| 05 | [Amazon EKS & Microservices](modules/05-eks-microservices/) | 3 | Both | Microservices on EKS | ✅ Ready |
 | 06 | [Monitoring on EKS](modules/06-monitoring-on-eks/) | 3 | Both | Monitoring on EKS | 🚧 Coming soon |
 | 07 | [CI/CD Pipelines & GitOps](modules/07-cicd-gitops/) | 4 | Both (ArgoCD in Enterprise) | CI/CD & GitOps pipeline | 🚧 Coming soon |
 | 08 | [Terraform for Enterprise](modules/08-terraform/) | 4 | ★ Enterprise | Dev, stage and prod from the same modules | 🚧 Coming soon |
@@ -61,6 +61,12 @@ zidd-4.0/
     ├── 03-kubernetes-core/
     │   ├── README.md          ← recording, topics, Task 1, 10 interview questions
     │   └── images/
+    ├── 04-aws-cloud-foundations/
+    │   ├── README.md          ← recording, IAM, S3 + CloudFront, VPC tasks, 10 interview questions
+    │   └── images/
+    ├── 05-eks-microservices/
+    │   ├── README.md          ← recording, EKS setup, why Ingress, Task 1, 10 interview questions
+    │   └── images/
     ├── ...                    ← one folder per module
     └── 12-coming-soon/
         └── README.md
@@ -72,13 +78,15 @@ New modules are added here as the weeks go on. Run `git pull` to get the latest.
 
 ## 🚀 Start here
 
-Three modules are ready. Do them in this order:
+Five modules are ready. Do them in this order:
 
 | Step | Module | What to do |
 |---|---|---|
 | 1 | 👉 **[Module 01: Linux & Bash Foundations](modules/01-linux-bash/README.md)** | Watch the Linux recording, then work through the three tasks. |
 | 2 | 👉 **[Module 02: Docker: Containers from Scratch](modules/02-docker/README.md)** | Watch the Docker recording, clone the [workshop code](https://github.com/jadeja-rajpal/docker-zidd3), do the three tasks, then build **Project #02: Containerize a Multi-Tier App**. |
 | 3 | 👉 **[Module 03: Kubernetes Core](modules/03-kubernetes-core/README.md)** | Watch the Kubernetes recording, clone the [manifests repo](https://github.com/jadeja-rajpal/kubernetes-zidd3), then do **Task 1**: a kind cluster with a frontend and backend talking over a ClusterIP Service. |
+| 4 | 👉 **[Module 04: AWS Cloud Foundations](modules/04-aws-cloud-foundations/README.md)** | Watch the AWS recording, then do the three tasks: IAM users and groups, a static website on S3 + CloudFront, and a VPC built from scratch. **Delete the NAT Gateway when you're done.** |
+| 5 | 👉 **[Module 05: Amazon EKS & Microservices](modules/05-eks-microservices/README.md)** | Watch the EKS recording (files in the [same repo](https://github.com/jadeja-rajpal/kubernetes-zidd3)), then do **Task 1**: an EKS cluster with two apps behind one Ingress. **Delete the cluster when you're done.** |
 
 > Practice on your own VM, WSL2 or a cloud instance. **Never practice on a production server.**
 
