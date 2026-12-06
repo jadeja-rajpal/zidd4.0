@@ -21,8 +21,8 @@ This repo is your home base for the next six weeks. Every module has its own fol
 | 03 | [Kubernetes Core](modules/03-kubernetes-core/) | 2 | Both | Deploy to local Kubernetes | ✅ Ready |
 | 04 | [AWS Cloud Foundations](modules/04-aws-cloud-foundations/) | 2 | Both | Multi-AZ VPC on AWS | ✅ Ready |
 | 05 | [Amazon EKS & Microservices](modules/05-eks-microservices/) | 3 | Both | Microservices on EKS | ✅ Ready |
-| 06 | [Monitoring on EKS](modules/06-monitoring-on-eks/) | 3 | Both | Monitoring on EKS | 🚧 Coming soon |
-| 07 | [CI/CD Pipelines & GitOps](modules/07-cicd-gitops/) | 4 | Both (ArgoCD in Enterprise) | CI/CD & GitOps pipeline | 🚧 Coming soon |
+| 06 | [Monitoring on EKS](modules/06-monitoring-on-eks/) | 3 | Both | Monitoring on EKS | ✅ Ready |
+| 07 | [CI/CD Pipelines & GitOps](modules/07-cicd-gitops/) | 4 | Both (ArgoCD in Enterprise) | CI/CD & GitOps pipeline | ✅ Part 1 ready · ArgoCD coming soon |
 | 08 | [Terraform for Enterprise](modules/08-terraform/) | 4 | ★ Enterprise | Dev, stage and prod from the same modules | 🚧 Coming soon |
 | 09 | [Troubleshooting, HA/DR & FinOps](modules/09-troubleshooting-ha-dr-finops/) | 5 | Both | Troubleshooting, HA/DR & FinOps | 🚧 Coming soon |
 | 10 | [Job Preparation & Placement](modules/10-job-prep-placement/) | 5 | Both | Job preparation & placement | 🚧 Coming soon |
@@ -65,7 +65,13 @@ zidd-4.0/
     │   ├── README.md          ← recording, IAM, S3 + CloudFront, VPC tasks, 10 interview questions
     │   └── images/
     ├── 05-eks-microservices/
-    │   ├── README.md          ← recording, EKS setup, why Ingress, Task 1, 10 interview questions
+    │   ├── README.md          ← 3 parts: EKS + Ingress, autoscaling, Helm · 3 tasks · 20 interview questions
+    │   └── images/
+    ├── 06-monitoring-on-eks/
+    │   ├── README.md          ← recording, Prometheus + Grafana, alert to Discord, 10 interview questions
+    │   └── images/
+    ├── 07-cicd-gitops/
+    │   ├── README.md          ← Part 1: GitHub Actions → ECR → EKS, 10 interview questions
     │   └── images/
     ├── ...                    ← one folder per module
     └── 12-coming-soon/
@@ -78,7 +84,7 @@ New modules are added here as the weeks go on. Run `git pull` to get the latest.
 
 ## 🚀 Start here
 
-Five modules are ready. Do them in this order:
+Seven modules are ready (Module 07 Part 1). Do them in this order:
 
 | Step | Module | What to do |
 |---|---|---|
@@ -86,7 +92,9 @@ Five modules are ready. Do them in this order:
 | 2 | 👉 **[Module 02: Docker: Containers from Scratch](modules/02-docker/README.md)** | Watch the Docker recording, clone the [workshop code](https://github.com/jadeja-rajpal/docker-zidd3), do the three tasks, then build **Project #02: Containerize a Multi-Tier App**. |
 | 3 | 👉 **[Module 03: Kubernetes Core](modules/03-kubernetes-core/README.md)** | Watch the Kubernetes recording, clone the [manifests repo](https://github.com/jadeja-rajpal/kubernetes-zidd3), then do **Task 1**: a kind cluster with a frontend and backend talking over a ClusterIP Service. |
 | 4 | 👉 **[Module 04: AWS Cloud Foundations](modules/04-aws-cloud-foundations/README.md)** | Watch the AWS recording, then do the three tasks: IAM users and groups, a static website on S3 + CloudFront, and a VPC built from scratch. **Delete the NAT Gateway when you're done.** |
-| 5 | 👉 **[Module 05: Amazon EKS & Microservices](modules/05-eks-microservices/README.md)** | Watch the EKS recording (files in the [same repo](https://github.com/jadeja-rajpal/kubernetes-zidd3)), then do **Task 1**: an EKS cluster with two apps behind one Ingress. **Delete the cluster when you're done.** |
+| 5 | 👉 **[Module 05: Amazon EKS & Microservices](modules/05-eks-microservices/README.md)** | Three parts, three recordings (files in the [same repo](https://github.com/jadeja-rajpal/kubernetes-zidd3)): **EKS + Ingress**, **Autoscaling** and **Helm**, with one task each. **Delete the cluster when you're done.** |
+| 6 | 👉 **[Module 06: Monitoring on EKS](modules/06-monitoring-on-eks/README.md)** | Watch the monitoring recording, install kube-prometheus-stack, and send a CPU alert to Discord. |
+| 7 | 👉 **[Module 07: CI/CD Pipelines & GitOps](modules/07-cicd-gitops/README.md)** | Watch **Part 1** (code in [Zidd3-cd-cd](https://github.com/jadeja-rajpal/Zidd3-cd-cd)) and build a GitHub Actions pipeline that deploys to EKS on every push. |
 
 > Practice on your own VM, WSL2 or a cloud instance. **Never practice on a production server.**
 
